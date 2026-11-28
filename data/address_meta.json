@@ -29051,5 +29051,9 @@
   "name": null,
   "proxy": null,
   "impl": []
+ },
+ "0xabcb9dc56ce7e9e72d57d0ede32086a577d7e8c8": {
+  "kind": "eoa",
+  "code_len": 0
  }
 }

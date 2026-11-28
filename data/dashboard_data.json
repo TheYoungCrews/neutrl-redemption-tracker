@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-11-28T13:07:13+00:00",
+ "generated_at_utc": "2026-11-28T20:58:24+00:00",
  "blocks": {
   "snapshot": 25745731,
   "snapshot_ts": 1786619687,
@@ -9,12 +9,12 @@
   "reopen_cooldown_ts": 1789645631,
   "redeem_open": 25997438,
   "redeem_open_ts": 1789650863,
-  "as_of": 26513915,
-  "as_of_ts": 1795871135,
+  "as_of": 26516273,
+  "as_of_ts": 1795899479,
   "first_redeem": 25997444,
   "first_redeem_ts": 1789650935,
-  "last_redeem": 26508746,
-  "last_redeem_ts": 1795808975
+  "last_redeem": 26515994,
+  "last_redeem_ts": 1795896095
  },
  "rates": {
   "snusd_share_rate_snapshot": 1.0637600576426214,
@@ -40,33 +40,33 @@
    "silo_cooldowns_sum": 12758.556215305529,
    "assetlock_snusd_balance": 12452100.798715433,
    "assetlock_snusd_locks_sum": 12452100.798715433,
-   "assetlock_nusd_balance": 5744644.862391391,
-   "assetlock_nusd_locks_sum": 5744644.862391391,
-   "nusd_supply": 22673706.755135506,
-   "snusd_supply": 12809864.796713738,
-   "snusd_vault_nusd": 13634655.643190026,
-   "snusd_raw_holders": 379,
-   "nusd_raw_holders": 563
+   "assetlock_nusd_balance": 5744444.316574508,
+   "assetlock_nusd_locks_sum": 5744444.316574508,
+   "nusd_supply": 22673703.60340376,
+   "snusd_supply": 12810050.249989564,
+   "snusd_vault_nusd": 13634853.03727606,
+   "snusd_raw_holders": 380,
+   "nusd_raw_holders": 562
   }
  },
  "totals": {
-  "redeem_events": 1082,
-  "unique_redeemers": 985,
-  "nusd_redeemed": 30716355.0298854,
-  "usdc_paid": 15665341.064712,
-  "pct_of_nusd_supply_redeemed": 57.53197131250214,
-  "signed_message_wallets": 986,
+  "redeem_events": 1083,
+  "unique_redeemers": 986,
+  "nusd_redeemed": 30716358.181617152,
+  "usdc_paid": 15665342.672095,
+  "pct_of_nusd_supply_redeemed": 57.531977215720175,
+  "signed_message_wallets": 987,
   "signed_not_redeemed": 1,
-  "outsider_redeemers": 280,
-  "outsider_nusd": 12664052.672192695,
-  "outsider_usdc": 6458666.862648,
+  "outsider_redeemers": 281,
+  "outsider_nusd": 12664055.823924445,
+  "outsider_usdc": 6458668.470031,
   "contract_redeemers": 1,
   "contract_redeemer_nusd": 449.7437482472429,
   "usdc_funded_to_reserve": 17569919.962687,
-  "usdc_out_of_reserve": 15665341.064712,
-  "usdc_reserve_now": 1904578.897975,
-  "snusd_shares_unstaked_since_reopen": 19117570.1659443,
-  "snusd_nusd_unstaked_since_reopen": 20348496.26313338,
+  "usdc_out_of_reserve": 15665342.672095,
+  "usdc_reserve_now": 1904577.290592,
+  "snusd_shares_unstaked_since_reopen": 19117573.127020743,
+  "snusd_nusd_unstaked_since_reopen": 20348499.41486513,
   "snusd_unstakers_since_reopen": 59,
   "strata_snusd_unstaked": 0,
   "protocol_contract_value_snapshot": 14087394.244306589,
@@ -19280,6 +19280,11 @@
    2.46
   ],
   [
+   "0xd7b8299efc94a307123499288ccb033f3e07daef",
+   3.15,
+   1.61
+  ],
+  [
    "0x582d78398962d0a2e582c477c667c93752752e1c",
    1.86,
    0.95
@@ -20266,14 +20271,14 @@
   },
   {
    "date": "2026-11-28",
-   "redemptions": 0,
-   "new_wallets": 0,
-   "nusd": 0,
-   "usdc": 0,
-   "cum_wallets": 985,
+   "redemptions": 1,
+   "new_wallets": 1,
+   "nusd": 3.1517317493751835,
+   "usdc": 1.607383,
+   "cum_wallets": 986,
    "cum_snapshot_wallets": 704,
-   "cum_nusd": 30716355.029885396,
-   "cum_usdc": 15665341.064712021,
+   "cum_nusd": 30716358.181617144,
+   "cum_usdc": 15665342.672095021,
    "cum_snapshot_capital": 16402961.337126153
   }
  ],
@@ -20474,7 +20479,7 @@
   ],
   [
    "Other wallets (transfers/OTC)",
-   463020.2012468258
+   463023.35297857516
   ],
   [
    "Pendle SY-NUSD",
@@ -22723,7 +22728,7 @@
    "redeemed_nusd": 0.0,
    "usdc": 0.0,
    "redeemed": false,
-   "remaining_value": 4632.102283074727,
+   "remaining_value": 4628.950551325352,
    "signed": false,
    "restricted": "NUSD denylisted",
    "status": "Not redeemed"

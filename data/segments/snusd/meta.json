@@ -1,7 +1,7 @@
 {
  "address": "0x08EFCC2F3e61185D0EA7F8830B3FEc9Bfa2EE313",
  "from_block": 23495849,
- "to_block": 26513915,
- "count": 69586,
+ "to_block": 26516273,
+ "count": 69595,
  "segment_blocks": 100000
 }
