@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-11-29T19:20:05+00:00",
+ "generated_at_utc": "2026-11-30T01:57:32+00:00",
  "blocks": {
   "snapshot": 25745731,
   "snapshot_ts": 1786619687,
@@ -9,8 +9,8 @@
   "reopen_cooldown_ts": 1789645631,
   "redeem_open": 25997438,
   "redeem_open_ts": 1789650863,
-  "as_of": 26522965,
-  "as_of_ts": 1795979987,
+  "as_of": 26524943,
+  "as_of_ts": 1796003831,
   "first_redeem": 25997444,
   "first_redeem_ts": 1789650935,
   "last_redeem": 26515994,
@@ -43,10 +43,10 @@
    "assetlock_nusd_balance": 5744444.316574508,
    "assetlock_nusd_locks_sum": 5744444.316574508,
    "nusd_supply": 22673703.60340376,
-   "snusd_supply": 12810050.249989564,
-   "snusd_vault_nusd": 13634853.03727606,
-   "snusd_raw_holders": 379,
-   "nusd_raw_holders": 562
+   "snusd_supply": 12810052.975286387,
+   "snusd_vault_nusd": 13634855.938047014,
+   "snusd_raw_holders": 380,
+   "nusd_raw_holders": 563
   }
  },
  "totals": {
@@ -5942,7 +5942,7 @@
    252.28,
    0.0,
    0.0,
-   330.9,
+   330.91,
    "Not redeemed",
    "EOA",
    ""
@@ -13807,8 +13807,8 @@
    1.15,
    0.0,
    0.0,
-   0.0,
-   "Not redeemed (tokens moved out)",
+   0.2,
+   "Not redeemed",
    "EOA",
    ""
   ],
@@ -22531,7 +22531,7 @@
    "redeemed_nusd": 0.0,
    "usdc": 0.0,
    "redeemed": false,
-   "remaining_value": 18870.955404105243,
+   "remaining_value": 18870.75841679375,
    "signed": false,
    "restricted": null,
    "status": "Not redeemed"
@@ -22569,7 +22569,7 @@
    "redeemed_nusd": 0.0,
    "usdc": 0.0,
    "redeemed": false,
-   "remaining_value": 1080388.5763014464,
+   "remaining_value": 1080385.6682603906,
    "signed": false,
    "restricted": null,
    "status": "Not redeemed"
@@ -22740,7 +22740,7 @@
    "redeemed_nusd": 0.0,
    "usdc": 0.0,
    "redeemed": false,
-   "remaining_value": 4629.301196328043,
+   "remaining_value": 4632.201967281211,
    "signed": false,
    "restricted": "NUSD denylisted",
    "status": "Not redeemed"
