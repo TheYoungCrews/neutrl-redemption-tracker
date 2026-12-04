@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-04T09:57:04+00:00",
+ "generated_at_utc": "2026-12-04T19:10:19+00:00",
  "blocks": {
   "snapshot": 25745731,
   "snapshot_ts": 1786619687,
@@ -9,12 +9,12 @@
   "reopen_cooldown_ts": 1789645631,
   "redeem_open": 25997438,
   "redeem_open_ts": 1789650863,
-  "as_of": 26556033,
-  "as_of_ts": 1796378195,
+  "as_of": 26558792,
+  "as_of_ts": 1796411399,
   "first_redeem": 25997444,
   "first_redeem_ts": 1789650935,
-  "last_redeem": 26549164,
-  "last_redeem_ts": 1796295503
+  "last_redeem": 26558503,
+  "last_redeem_ts": 1796407931
  },
  "rates": {
   "snusd_share_rate_snapshot": 1.0637600576426214,
@@ -42,32 +42,32 @@
    "assetlock_snusd_locks_sum": 12452100.798715433,
    "assetlock_nusd_balance": 5743720.589691307,
    "assetlock_nusd_locks_sum": 5743720.589691307,
-   "nusd_supply": 22670040.37451942,
-   "snusd_supply": 12801562.729605837,
-   "snusd_vault_nusd": 13625819.029538026,
+   "nusd_supply": 22669509.529843442,
+   "snusd_supply": 12801061.992215075,
+   "snusd_vault_nusd": 13625286.051087508,
    "snusd_raw_holders": 384,
-   "nusd_raw_holders": 562
+   "nusd_raw_holders": 564
   }
  },
  "totals": {
-  "redeem_events": 1091,
+  "redeem_events": 1093,
   "unique_redeemers": 991,
-  "nusd_redeemed": 30720021.41050149,
-  "usdc_paid": 15667210.918822,
-  "pct_of_nusd_supply_redeemed": 57.538838471845125,
+  "nusd_redeemed": 30720552.255177468,
+  "usdc_paid": 15667481.649605,
+  "pct_of_nusd_supply_redeemed": 57.53983274804227,
   "signed_message_wallets": 992,
   "signed_not_redeemed": 1,
   "outsider_redeemers": 284,
-  "outsider_nusd": 12667325.296676083,
-  "outsider_usdc": 6460335.901131,
+  "outsider_nusd": 12667856.14135206,
+  "outsider_usdc": 6460606.631914,
   "contract_redeemers": 1,
   "contract_redeemer_nusd": 449.7437482472429,
   "usdc_funded_to_reserve": 17569919.962687,
-  "usdc_out_of_reserve": 15667210.918822,
-  "usdc_reserve_now": 1902709.043865,
-  "snusd_shares_unstaked_since_reopen": 19126762.64738182,
-  "snusd_nusd_unstaked_since_reopen": 20358280.622367144,
-  "snusd_unstakers_since_reopen": 61,
+  "usdc_out_of_reserve": 15667481.649605,
+  "usdc_reserve_now": 1902438.313082,
+  "snusd_shares_unstaked_since_reopen": 19127762.554510485,
+  "snusd_nusd_unstaked_since_reopen": 20359344.910678603,
+  "snusd_unstakers_since_reopen": 62,
   "strata_snusd_unstaked": 0,
   "protocol_contract_value_snapshot": 14087394.244306589,
   "protocol_contracts_snapshot": 125
@@ -4919,8 +4919,8 @@
    533.13,
    0.0,
    0.0,
-   533.44,
-   "Not redeemed",
+   0.0,
+   "Not redeemed (tokens moved out)",
    "EOA",
    ""
   ],
@@ -18600,6 +18600,11 @@
    533.89
   ],
   [
+   "0x28e70a6e02792ef4107df6656e1db8b3db856935",
+   1029.72,
+   525.16
+  ],
+  [
    "0x38517feee7c294e22848c72aaea0a67f88888888",
    1027.47,
    524.01
@@ -18760,11 +18765,6 @@
    285.15
   ],
   [
-   "0x28e70a6e02792ef4107df6656e1db8b3db856935",
-   556.12,
-   283.62
-  ],
-  [
    "0x8526382804a3052bbed12b7f57189a05b1dc94e7",
    545.82,
    278.37
@@ -18800,6 +18800,11 @@
    234.65
   ],
   [
+   "0xfc1e0bc6eba219737210327bd21b07dfd7a6f09e",
+   459.72,
+   234.46
+  ],
+  [
    "0x641220254636ccd55d0eb52854f0954613c7fa4f",
    458.46,
    233.81
@@ -18813,11 +18818,6 @@
    "0x5738e8593dc762d1337152b3d16cdfd54986d78c",
    410.1,
    209.15
-  ],
-  [
-   "0xfc1e0bc6eba219737210327bd21b07dfd7a6f09e",
-   402.47,
-   205.26
   ],
   [
    "0x97957ab5d96c3bf5042bfc1e79bdcb25bfbab9df",
@@ -20358,14 +20358,14 @@
   },
   {
    "date": "2026-12-04",
-   "redemptions": 0,
+   "redemptions": 2,
    "new_wallets": 0,
-   "nusd": 0,
-   "usdc": 0,
+   "nusd": 530.8446759771996,
+   "usdc": 270.730783,
    "cum_wallets": 991,
    "cum_snapshot_wallets": 706,
-   "cum_nusd": 30720021.410501484,
-   "cum_usdc": 15667210.91882202,
+   "cum_nusd": 30720552.25517746,
+   "cum_usdc": 15667481.64960502,
    "cum_snapshot_capital": 16403355.093258852
   }
  ],
@@ -20582,7 +20582,7 @@
   ],
   [
    "Uniswap v4 PoolManager",
-   22020.190065612594
+   22551.034288537223
   ],
   [
    "Unverified contract",
@@ -22815,7 +22815,7 @@
    "redeemed_nusd": 0.0,
    "usdc": 0.0,
    "redeemed": false,
-   "remaining_value": 4649.218499451878,
+   "remaining_value": 4649.684137468593,
    "signed": false,
    "restricted": "NUSD denylisted",
    "status": "Not redeemed"
