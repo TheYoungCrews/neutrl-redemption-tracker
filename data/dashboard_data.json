@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-07T01:54:21+00:00",
+ "generated_at_utc": "2026-12-07T11:40:24+00:00",
  "blocks": {
   "snapshot": 25745731,
   "snapshot_ts": 1786619687,
@@ -9,8 +9,8 @@
   "reopen_cooldown_ts": 1789645631,
   "redeem_open": 25997438,
   "redeem_open_ts": 1789650863,
-  "as_of": 26575176,
-  "as_of_ts": 1796608439,
+  "as_of": 26578097,
+  "as_of_ts": 1796643599,
   "first_redeem": 25997444,
   "first_redeem_ts": 1789650935,
   "last_redeem": 26573686,
@@ -20386,6 +20386,18 @@
    "new_wallets": 2,
    "nusd": 5364.290167585576,
    "usdc": 2735.787985,
+   "cum_wallets": 995,
+   "cum_snapshot_wallets": 710,
+   "cum_nusd": 30727043.940362815,
+   "cum_usdc": 15670792.40904802,
+   "cum_snapshot_capital": 16409843.708681796
+  },
+  {
+   "date": "2026-12-07",
+   "redemptions": 0,
+   "new_wallets": 0,
+   "nusd": 0,
+   "usdc": 0,
    "cum_wallets": 995,
    "cum_snapshot_wallets": 710,
    "cum_nusd": 30727043.940362815,
