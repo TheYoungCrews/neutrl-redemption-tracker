@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-12T19:50:37+00:00",
+ "generated_at_utc": "2026-12-13T08:39:28+00:00",
  "blocks": {
   "snapshot": 25745731,
   "snapshot_ts": 1786619687,
@@ -9,12 +9,12 @@
   "reopen_cooldown_ts": 1789645631,
   "redeem_open": 25997438,
   "redeem_open_ts": 1789650863,
-  "as_of": 26616359,
-  "as_of_ts": 1797105011,
+  "as_of": 26620192,
+  "as_of_ts": 1797151139,
   "first_redeem": 25997444,
   "first_redeem_ts": 1789650935,
-  "last_redeem": 26613069,
-  "last_redeem_ts": 1797065447
+  "last_redeem": 26616855,
+  "last_redeem_ts": 1797110987
  },
  "rates": {
   "snusd_share_rate_snapshot": 1.0637600576426214,
@@ -40,33 +40,33 @@
    "silo_cooldowns_sum": 21853.760079654854,
    "assetlock_snusd_balance": 12451600.798715433,
    "assetlock_snusd_locks_sum": 12451600.798715433,
-   "assetlock_nusd_balance": 5742228.073498238,
-   "assetlock_nusd_locks_sum": 5742228.073498238,
-   "nusd_supply": 22657201.175265405,
-   "snusd_supply": 12785698.014968054,
-   "snusd_vault_nusd": 13608932.83094059,
-   "snusd_raw_holders": 379,
-   "nusd_raw_holders": 566
+   "assetlock_nusd_balance": 5741728.859423237,
+   "assetlock_nusd_locks_sum": 5741728.859423237,
+   "nusd_supply": 22657161.964479975,
+   "snusd_supply": 12785661.176130824,
+   "snusd_vault_nusd": 13608893.620155158,
+   "snusd_raw_holders": 380,
+   "nusd_raw_holders": 567
   }
  },
  "totals": {
-  "redeem_events": 1115,
-  "unique_redeemers": 1006,
-  "nusd_redeemed": 30732860.609755505,
-  "usdc_paid": 15673758.91043,
-  "pct_of_nusd_supply_redeemed": 57.562886391672805,
+  "redeem_events": 1116,
+  "unique_redeemers": 1007,
+  "nusd_redeemed": 30732899.820540935,
+  "usdc_paid": 15673778.90793,
+  "pct_of_nusd_supply_redeemed": 57.56295983377817,
   "signed_message_wallets": 1009,
-  "signed_not_redeemed": 3,
-  "outsider_redeemers": 287,
-  "outsider_nusd": 12671533.405017372,
-  "outsider_usdc": 6462482.036378,
+  "signed_not_redeemed": 2,
+  "outsider_redeemers": 288,
+  "outsider_nusd": 12671572.615802804,
+  "outsider_usdc": 6462502.033878,
   "contract_redeemers": 1,
   "contract_redeemer_nusd": 449.7437482472429,
   "usdc_funded_to_reserve": 17569919.962687,
-  "usdc_out_of_reserve": 15673758.91043,
-  "usdc_reserve_now": 1896161.052257,
-  "snusd_shares_unstaked_since_reopen": 19143585.934613515,
-  "snusd_nusd_unstaked_since_reopen": 20376187.113327883,
+  "usdc_out_of_reserve": 15673778.90793,
+  "usdc_reserve_now": 1896141.054757,
+  "snusd_shares_unstaked_since_reopen": 19143622.773450743,
+  "snusd_nusd_unstaked_since_reopen": 20376226.324113313,
   "snusd_unstakers_since_reopen": 63,
   "strata_snusd_unstaked": 0,
   "protocol_contract_value_snapshot": 14087394.244306589,
@@ -19195,6 +19195,11 @@
    23.08
   ],
   [
+   "0x8236314affaebe1990306243f0b17f69c66aad10",
+   39.21,
+   20.0
+  ],
+  [
    "0xd22064e2f3f739a3a9cf8d582de003a97b5841e4",
    37.33,
    19.04
@@ -20469,14 +20474,26 @@
   },
   {
    "date": "2026-12-12",
-   "redemptions": 3,
-   "new_wallets": 1,
-   "nusd": 2836.5748736806213,
-   "usdc": 1446.653184,
-   "cum_wallets": 1006,
+   "redemptions": 4,
+   "new_wallets": 2,
+   "nusd": 2875.7856591116697,
+   "usdc": 1466.6506840000002,
+   "cum_wallets": 1007,
    "cum_snapshot_wallets": 718,
-   "cum_nusd": 30732860.609755494,
-   "cum_usdc": 15673758.910430022,
+   "cum_nusd": 30732899.820540924,
+   "cum_usdc": 15673778.907930022,
+   "cum_snapshot_capital": 16411620.717276493
+  },
+  {
+   "date": "2026-12-13",
+   "redemptions": 0,
+   "new_wallets": 0,
+   "nusd": 0,
+   "usdc": 0,
+   "cum_wallets": 1007,
+   "cum_snapshot_wallets": 718,
+   "cum_nusd": 30732899.820540924,
+   "cum_usdc": 15673778.907930022,
    "cum_snapshot_capital": 16411620.717276493
   }
  ],
@@ -20694,7 +20711,7 @@
   ],
   [
    "Uniswap v4 PoolManager",
-   25907.608276096504
+   25946.819061527553
   ],
   [
    "Unverified contract",
@@ -22927,7 +22944,7 @@
    "redeemed_nusd": 0.0,
    "usdc": 0.0,
    "redeemed": false,
-   "remaining_value": 1942.8705157462923,
+   "remaining_value": 1902.9961440555126,
    "signed": false,
    "restricted": "NUSD denylisted",
    "status": "Not redeemed"
