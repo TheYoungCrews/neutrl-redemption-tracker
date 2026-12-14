@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-14T01:00:39+00:00",
+ "generated_at_utc": "2026-12-14T15:44:39+00:00",
  "blocks": {
   "snapshot": 25745731,
   "snapshot_ts": 1786619687,
@@ -9,8 +9,8 @@
   "reopen_cooldown_ts": 1789645631,
   "redeem_open": 25997438,
   "redeem_open_ts": 1789650863,
-  "as_of": 26625086,
-  "as_of_ts": 1797210011,
+  "as_of": 26629493,
+  "as_of_ts": 1797263051,
   "first_redeem": 25997444,
   "first_redeem_ts": 1789650935,
   "last_redeem": 26623462,
@@ -43,10 +43,10 @@
    "assetlock_nusd_balance": 5741728.859423237,
    "assetlock_nusd_locks_sum": 5741728.859423237,
    "nusd_supply": 22654472.205101624,
-   "snusd_supply": 12785661.176130824,
-   "snusd_vault_nusd": 13608893.620155158,
+   "snusd_supply": 12785664.010345317,
+   "snusd_vault_nusd": 13608896.636856683,
    "snusd_raw_holders": 380,
-   "nusd_raw_holders": 566
+   "nusd_raw_holders": 565
   }
  },
  "totals": {
@@ -13103,8 +13103,8 @@
    0.0,
    0.0,
    0.0,
-   3.02,
-   "Not redeemed",
+   0.0,
+   "Not redeemed (tokens moved out)",
    "EOA",
    ""
   ],
@@ -20500,6 +20500,18 @@
    "cum_nusd": 30735589.579919275,
    "cum_usdc": 15675150.685212022,
    "cum_snapshot_capital": 16414147.545220084
+  },
+  {
+   "date": "2026-12-14",
+   "redemptions": 0,
+   "new_wallets": 0,
+   "nusd": 0,
+   "usdc": 0,
+   "cum_wallets": 1009,
+   "cum_snapshot_wallets": 719,
+   "cum_nusd": 30735589.579919275,
+   "cum_usdc": 15675150.685212022,
+   "cum_snapshot_capital": 16414147.545220084
   }
  ],
  "snusd_wallet_first_redeem_ts": [
@@ -22950,7 +22962,7 @@
    "redeemed_nusd": 0.0,
    "usdc": 0.0,
    "redeemed": false,
-   "remaining_value": 1902.9961440555126,
+   "remaining_value": 1906.0128455788426,
    "signed": false,
    "restricted": "NUSD denylisted",
    "status": "Not redeemed"
