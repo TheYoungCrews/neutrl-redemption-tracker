@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-13T08:39:28+00:00",
+ "generated_at_utc": "2026-12-14T01:00:39+00:00",
  "blocks": {
   "snapshot": 25745731,
   "snapshot_ts": 1786619687,
@@ -9,12 +9,12 @@
   "reopen_cooldown_ts": 1789645631,
   "redeem_open": 25997438,
   "redeem_open_ts": 1789650863,
-  "as_of": 26620192,
-  "as_of_ts": 1797151139,
+  "as_of": 26625086,
+  "as_of_ts": 1797210011,
   "first_redeem": 25997444,
   "first_redeem_ts": 1789650935,
-  "last_redeem": 26616855,
-  "last_redeem_ts": 1797110987
+  "last_redeem": 26623462,
+  "last_redeem_ts": 1797190463
  },
  "rates": {
   "snusd_share_rate_snapshot": 1.0637600576426214,
@@ -42,29 +42,29 @@
    "assetlock_snusd_locks_sum": 12451600.798715433,
    "assetlock_nusd_balance": 5741728.859423237,
    "assetlock_nusd_locks_sum": 5741728.859423237,
-   "nusd_supply": 22657161.964479975,
+   "nusd_supply": 22654472.205101624,
    "snusd_supply": 12785661.176130824,
    "snusd_vault_nusd": 13608893.620155158,
    "snusd_raw_holders": 380,
-   "nusd_raw_holders": 567
+   "nusd_raw_holders": 566
   }
  },
  "totals": {
-  "redeem_events": 1116,
-  "unique_redeemers": 1007,
-  "nusd_redeemed": 30732899.820540935,
-  "usdc_paid": 15673778.90793,
-  "pct_of_nusd_supply_redeemed": 57.56295983377817,
-  "signed_message_wallets": 1009,
+  "redeem_events": 1118,
+  "unique_redeemers": 1009,
+  "nusd_redeemed": 30735589.579919286,
+  "usdc_paid": 15675150.685212,
+  "pct_of_nusd_supply_redeemed": 57.56799777396483,
+  "signed_message_wallets": 1011,
   "signed_not_redeemed": 2,
-  "outsider_redeemers": 288,
-  "outsider_nusd": 12671572.615802804,
-  "outsider_usdc": 6462502.033878,
+  "outsider_redeemers": 289,
+  "outsider_nusd": 12671734.35231958,
+  "outsider_usdc": 6462584.519501,
   "contract_redeemers": 1,
   "contract_redeemer_nusd": 449.7437482472429,
   "usdc_funded_to_reserve": 17569919.962687,
-  "usdc_out_of_reserve": 15673778.90793,
-  "usdc_reserve_now": 1896141.054757,
+  "usdc_out_of_reserve": 15675150.685212,
+  "usdc_reserve_now": 1894769.277475,
   "snusd_shares_unstaked_since_reopen": 19143622.773450743,
   "snusd_nusd_unstaked_since_reopen": 20376226.324113313,
   "snusd_unstakers_since_reopen": 63,
@@ -74,63 +74,63 @@
  },
  "summary_all": {
   "wallets": 1599,
-  "redeemed_wallets": 718,
-  "pct_wallets": 44.903064415259536,
+  "redeemed_wallets": 719,
+  "pct_wallets": 44.96560350218887,
   "affected_usd": 39283828.33837679,
-  "redeemed_usd_capped": 16411620.717276504,
-  "redeemed_usd_raw": 18060877.460989885,
-  "pct_capital": 41.7770400988231,
-  "usdc_paid": 9211047.504744
+  "redeemed_usd_capped": 16414147.545220096,
+  "redeemed_usd_raw": 18063405.48385146,
+  "pct_capital": 41.78347233328311,
+  "usdc_paid": 9212336.796403
  },
  "summary_snusd": {
   "wallets": 483,
-  "redeemed_wallets": 181,
-  "pct_wallets": 37.47412008281574,
+  "redeemed_wallets": 182,
+  "pct_wallets": 37.68115942028986,
   "affected_usd": 20520200.621821616,
-  "redeemed_usd_capped": 6760654.965914362,
-  "redeemed_usd_raw": 8138103.848455447,
-  "pct_capital": 32.94633951446332,
-  "usdc_paid": 4150432.962614
+  "redeemed_usd_capped": 6763181.7938579535,
+  "redeemed_usd_raw": 8140631.8713170225,
+  "pct_capital": 32.95865337040537,
+  "usdc_paid": 4151722.254273
  },
  "summary_all_nodust": {
   "wallets": 1285,
-  "redeemed_wallets": 708,
-  "pct_wallets": 55.09727626459144,
+  "redeemed_wallets": 709,
+  "pct_wallets": 55.175097276264594,
   "affected_usd": 39283771.825821735,
-  "redeemed_usd_capped": 16411617.593180424,
-  "redeemed_usd_raw": 18040010.162441153,
-  "pct_capital": 41.77709224548762,
-  "usdc_paid": 9200405.182489
+  "redeemed_usd_capped": 16414144.421124013,
+  "redeemed_usd_raw": 18042538.18530273,
+  "pct_capital": 41.783524489200865,
+  "usdc_paid": 9201694.474148
  },
  "summary_snusd_nodust": {
   "wallets": 381,
-  "redeemed_wallets": 178,
-  "pct_wallets": 46.71916010498688,
+  "redeemed_wallets": 179,
+  "pct_wallets": 46.981627296587924,
   "affected_usd": 20520180.826885268,
-  "redeemed_usd_capped": 6760653.657513348,
-  "redeemed_usd_raw": 8137503.967992277,
-  "pct_capital": 32.94636492021372,
-  "usdc_paid": 4150127.023579
+  "redeemed_usd_capped": 6763180.48545694,
+  "redeemed_usd_raw": 8140031.990853853,
+  "pct_capital": 32.95867878803441,
+  "usdc_paid": 4151416.315238
  },
  "summary_all_unrestricted": {
   "wallets": 1598,
-  "redeemed_wallets": 718,
-  "pct_wallets": 44.931163954943685,
+  "redeemed_wallets": 719,
+  "pct_wallets": 44.993742177722154,
   "affected_usd": 26081412.71235611,
-  "redeemed_usd_capped": 16411620.717276504,
-  "redeemed_usd_raw": 18060877.460989885,
-  "pct_capital": 62.92458502257998,
-  "usdc_paid": 9211047.504744
+  "redeemed_usd_capped": 16414147.545220096,
+  "redeemed_usd_raw": 18063405.48385146,
+  "pct_capital": 62.934273255236164,
+  "usdc_paid": 9212336.796403
  },
  "summary_snusd_unrestricted": {
   "wallets": 482,
-  "redeemed_wallets": 181,
-  "pct_wallets": 37.551867219917014,
+  "redeemed_wallets": 182,
+  "pct_wallets": 37.75933609958506,
   "affected_usd": 7317784.995800933,
-  "redeemed_usd_capped": 6760654.965914362,
-  "redeemed_usd_raw": 8138103.848455447,
-  "pct_capital": 92.38663024116913,
-  "usdc_paid": 4150432.962614
+  "redeemed_usd_capped": 6763181.7938579535,
+  "redeemed_usd_raw": 8140631.8713170225,
+  "pct_capital": 92.4211601972288,
+  "usdc_paid": 4151722.254273
  },
  "restricted_list": [
   {
@@ -2739,10 +2739,10 @@
    "0x08a4f40076d8cba7f6b5ddfd502f8d3d66ad7d79",
    2526.83,
    2026.94,
-   0.0,
-   0.0,
    2528.02,
-   "Not redeemed",
+   1289.29,
+   0.0,
+   "Redeemed",
    "EOA",
    ""
   ],
@@ -18985,6 +18985,11 @@
    90.1
   ],
   [
+   "0x79481338346e75ff0569bffec4d117b7bd5f2c3a",
+   161.74,
+   82.49
+  ],
+  [
    "0xd3132354ddfa48f216d40ce19353e2483e22e6a3",
    157.3,
    80.22
@@ -19339,13 +19344,13 @@
   },
   {
    "wallets": 189,
-   "redeemed_wallets": 146,
-   "pct_wallets": 77.24867724867724,
+   "redeemed_wallets": 147,
+   "pct_wallets": 77.77777777777779,
    "affected_usd": 647327.0019159532,
-   "redeemed_usd_capped": 524446.4081221316,
-   "redeemed_usd_raw": 1150717.3729939074,
-   "pct_capital": 81.0172303287024,
-   "usdc_paid": 586865.860154,
+   "redeemed_usd_capped": 526973.2360657228,
+   "redeemed_usd_raw": 1153245.395855483,
+   "pct_capital": 81.40757831914807,
+   "usdc_paid": 588155.151813,
    "bucket": "$1k\u2013$10k"
   },
   {
@@ -19396,13 +19401,13 @@
   },
   {
    "wallets": 85,
-   "redeemed_wallets": 59,
-   "pct_wallets": 69.41176470588235,
+   "redeemed_wallets": 60,
+   "pct_wallets": 70.58823529411765,
    "affected_usd": 314298.7889652342,
-   "redeemed_usd_capped": 242418.9696541684,
-   "redeemed_usd_raw": 762157.5823018865,
-   "pct_capital": 77.1300998175285,
-   "usdc_paid": 388700.366941,
+   "redeemed_usd_capped": 244945.7975977595,
+   "redeemed_usd_raw": 764685.6051634621,
+   "pct_capital": 77.9340570812234,
+   "usdc_paid": 389989.6586,
    "bucket": "$1k\u2013$10k"
   },
   {
@@ -20486,15 +20491,15 @@
   },
   {
    "date": "2026-12-13",
-   "redemptions": 0,
-   "new_wallets": 0,
-   "nusd": 0,
-   "usdc": 0,
-   "cum_wallets": 1007,
-   "cum_snapshot_wallets": 718,
-   "cum_nusd": 30732899.820540924,
-   "cum_usdc": 15673778.907930022,
-   "cum_snapshot_capital": 16411620.717276493
+   "redemptions": 2,
+   "new_wallets": 2,
+   "nusd": 2689.7593783517286,
+   "usdc": 1371.777282,
+   "cum_wallets": 1009,
+   "cum_snapshot_wallets": 719,
+   "cum_nusd": 30735589.579919275,
+   "cum_usdc": 15675150.685212022,
+   "cum_snapshot_capital": 16414147.545220084
   }
  ],
  "snusd_wallet_first_redeem_ts": [
@@ -20678,7 +20683,8 @@
   1795433363,
   1795700327,
   1795803371,
-  1796552351
+  1796552351,
+  1797190463
  ],
  "outsider_sources": [
   [
@@ -20703,7 +20709,7 @@
   ],
   [
    "TokenizedVault",
-   72519.48077188377
+   72681.21728865987
   ],
   [
    "Euler EVault (esNUSD-3)",
@@ -20719,7 +20725,7 @@
   ],
   [
    "Pendle Merkle distributor",
-   14445.082710799174
+   14445.65971664651
   ],
   [
    "AggregationRouterV6",
@@ -22735,7 +22741,7 @@
    "redeemed_nusd": 0.0,
    "usdc": 0.0,
    "redeemed": false,
-   "remaining_value": 18868.76453827537,
+   "remaining_value": 18868.18753242803,
    "signed": false,
    "restricted": null,
    "status": "Not redeemed"
