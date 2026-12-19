@@ -1,7 +1,9 @@
 """Minimal keyless Ethereum JSON-RPC helper (public endpoints, with retry + range fallback)."""
 import requests, time, itertools
-PRIMARY = "https://mainnet.gateway.tenderly.co"          # allows wide eth_getLogs ranges
-FALLBACKS = ["https://eth.drpc.org", "https://ethereum-rpc.publicnode.com"]  # drpc free: <=10k blocks
+PRIMARY = "https://mainnet.gateway.tenderly.co"          # keyless eth_getLogs capped at 1,500 blocks (Dec 2026)
+# Dec 2026: drpc free plan now allows only 100-block ranges and PublicNode requires a token for archive
+# requests, so Flashbots (max 2,000 blocks per eth_getLogs) is the fallback.
+FALLBACKS = ["https://rpc.flashbots.net"]
 _s = requests.Session(); _id = itertools.count(1)
 
 def _post(url, method, params):
@@ -23,18 +25,18 @@ def _logs_chunk(address, topics, a, b):
     for i in range(4):
         try: return _post(PRIMARY, "eth_getLogs", q)
         except Exception as e: last = e; time.sleep(1 + 2*i)
-    # fallback: 10k-block pieces on drpc / publicnode
+    # fallback: 1,500-block pieces on Flashbots
     out = []
-    for s in range(a, b+1, 10000):
-        e = min(b, s+9999); qq = [{"address": address, "topics": topics, "fromBlock": hex(s), "toBlock": hex(e)}]
+    for s in range(a, b+1, 1500):
+        e = min(b, s+1499); qq = [{"address": address, "topics": topics, "fromBlock": hex(s), "toBlock": hex(e)}]
         for i in range(10):
-            try: out += _post(FALLBACKS[i % 2], "eth_getLogs", qq); break
+            try: out += _post(FALLBACKS[i % len(FALLBACKS)], "eth_getLogs", qq); break
             except Exception as ex:
                 if i == 9: raise RuntimeError(f"getLogs {s}-{e} failed: {ex} (primary: {last})")
                 time.sleep(1 + i)
     return out
 
-def get_logs(address, topics, start, end, step=50000):
+def get_logs(address, topics, start, end, step=1500):   # Tenderly keyless cap: 1,500 blocks (Dec 2026)
     out = []
     for a in range(start, end+1, step):
         out += _logs_chunk(address, topics, a, min(end, a+step-1))

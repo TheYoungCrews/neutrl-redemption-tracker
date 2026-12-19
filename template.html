@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Neutrl Redemption Tracker — NUSD &amp; sNUSD redemption progress</title>
+<title>Neutrl Redemption Tracker — Final Report (archived Dec 19, 2026)</title>
 <meta name="description" content="__META_DESC__">
 <meta name="theme-color" content="#0B0A0F">
 <link rel="canonical" href="__SITE_URL__">
@@ -54,7 +54,23 @@ header{position:relative;z-index:1;border-bottom:1px solid var(--line2)}
 .tickbar{position:relative;z-index:1;border-bottom:1px solid var(--line2);background:rgba(19,17,25,.6)}
 .updated{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;padding-top:12px;padding-bottom:12px;font:400 12.5px/1.4 var(--mono);color:var(--mut)}
 .updated b{color:var(--ink2);font-weight:400}.updated a{color:var(--ink2)}
-.live{color:var(--green)}.live::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-right:8px;vertical-align:1px;box-shadow:0 0 0 4px rgba(91,228,155,.14)}
+ .arch{color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:2px 10px;letter-spacing:.04em;text-transform:uppercase;font-size:11px}
+ .final{margin-top:40px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,rgba(26,23,34,.88),rgba(19,17,25,.88));padding:28px 30px 26px}
+ .final .fk{font:500 12.5px/1.3 var(--mono);color:var(--green);letter-spacing:.02em}
+ .final h2{font-size:34px;margin:8px 0 10px;display:block}
+ .final .fsub{color:var(--ink2);font-size:15.5px;line-height:1.6;margin:0 0 22px;max-width:820px}
+ .fgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+ .fgrid>div{background:#131119;padding:16px 18px 15px;min-width:0}
+ .fgrid .k{font:400 12px/1.3 var(--mono);color:var(--mut)}
+ .fgrid .v{font:500 28px/1.1 var(--mono);letter-spacing:-.04em;color:var(--ink);margin:8px 0 6px}
+ .fgrid .v.g{color:var(--green)}
+ .fgrid .n{font-size:13px;line-height:1.45;color:var(--ink2)}
+ .ftl{list-style:none;margin:24px 0 0;padding:0;border-top:1px solid var(--line)}
+ .ftl li{display:grid;grid-template-columns:150px 1fr;gap:18px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.55;color:var(--ink2)}
+ .ftl li b{color:var(--ink);font-weight:500}
+ .ftl .d{font:400 12.5px/1.7 var(--mono);color:var(--mut)}
+ .fnote{margin:16px 0 0;font-size:13px;line-height:1.55;color:var(--mut)}
+ .live{color:var(--green)}.live::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-right:8px;vertical-align:1px;box-shadow:0 0 0 4px rgba(91,228,155,.14)}
 .live.stale{color:var(--yel)}.live.stale::before{background:var(--yel);box-shadow:0 0 0 4px rgba(233,196,106,.14)}
 /* intro */
 .intro{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:44px;padding-bottom:36px}
@@ -146,6 +162,7 @@ footer{margin:72px 0 0;padding:22px 0 34px;color:var(--mut);font-size:13px;borde
 @media(max-width:900px){
  .wrap{padding-left:20px;padding-right:20px}.nav{display:none}.hide-m{display:none!important}.top{height:auto;min-height:64px;padding-top:10px;padding-bottom:10px}
  .updated{font-size:11.5px;gap:4px 14px}
+  .fgrid{grid-template-columns:repeat(2,1fr)}.final{padding:22px 18px 20px}.final h2{font-size:28px}.ftl li{grid-template-columns:1fr;gap:2px}
  .intro{grid-template-columns:1fr;gap:30px;padding-top:32px;padding-bottom:28px}
  h1{font-size:40px;margin:14px 0 16px}.lede{font-size:16px}.days{gap:2px;height:16px}
  .ringbox{max-width:340px;justify-self:center}.center .n{font-size:50px}
@@ -174,21 +191,45 @@ footer{margin:72px 0 0;padding:22px 0 34px;color:var(--mut);font-size:13px;borde
 <a href="#lookup" class="skip">Skip to wallet lookup</a>
 <header><div class="wrap top">
 <div class="brand"><a href="#overview" aria-label="Neutrl Redemption Tracker, back to top"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 34" aria-hidden="true"><rect x=".5" y=".5" width="33" height="33" rx="9" fill="#131119" stroke="#2A2633"/><circle cx="17.00" cy="6.80" r="1.77" fill="#5BE49B"/><circle cx="21.43" cy="7.81" r="1.77" fill="#5BE49B"/><circle cx="24.97" cy="10.64" r="1.77" fill="#5BE49B"/><circle cx="26.94" cy="14.73" r="1.77" fill="#5BE49B"/><circle cx="26.94" cy="19.27" r="1.77" fill="#5BE49B"/><circle cx="24.97" cy="23.36" r="1.77" fill="#3A3546"/><circle cx="21.43" cy="26.19" r="1.77" fill="#3A3546"/><circle cx="17.00" cy="27.20" r="1.77" fill="#3A3546"/><circle cx="12.57" cy="26.19" r="1.77" fill="#3A3546"/><circle cx="9.03" cy="23.36" r="1.77" fill="#3A3546"/><circle cx="7.06" cy="19.27" r="1.77" fill="#3A3546"/><circle cx="7.06" cy="14.73" r="1.77" fill="#3A3546"/><circle cx="9.03" cy="10.64" r="1.77" fill="#3A3546"/><circle cx="12.57" cy="7.81" r="1.77" fill="#3A3546"/><circle cx="17.0" cy="17.0" r="2.55" fill="#F2EEE6"/></svg></a><div><a class="bt" href="#overview"><b>Neutrl Redemption Tracker</b></a><span class="bsub">independent, onchain<span class="cr"><i aria-hidden="true"> · </i>built by <a href="https://x.com/theyoungcrews" target="_blank" rel="noopener">@theyoungcrews</a></span></span></div></div>
-<nav class="nav" aria-label="Sections"><a href="#overview">overview</a><a href="#strata">strata</a><a href="#lookup">wallet lookup</a><a href="#holders">holders</a><a href="#faq">faq</a><a href="#methodology">methodology</a></nav>
+<nav class="nav" aria-label="Sections"><a href="#overview">overview</a><a href="#final">final report</a><a href="#strata">strata</a><a href="#lookup">wallet lookup</a><a href="#holders">holders</a><a href="#faq">faq</a><a href="#methodology">methodology</a></nav>
 </div></header>
 <div class="tickbar"><div class="wrap updated" id="updated"></div></div>
 <main>
 <section class="wrap intro" id="overview">
 <div>
-<div class="kicker">NUSD / sNUSD · redemptions since the freeze</div>
-<h1>Neutrl froze on Aug&nbsp;13.<br><em>Who has redeemed since?</em></h1>
-<p class="lede"><a href="https://www.neutrl.finance/" target="_blank" rel="noopener">Neutrl</a> is a synthetic-dollar protocol (NUSD, staked as sNUSD). It <a href="https://x.com/Neutrl/status/2087863440136147224" target="_blank" rel="noopener">froze</a> NUSD and sNUSD on Aug 13, 2026 after a reserve shortfall. Redemptions reopened Sep 17 at a fixed 0.51 USDC per NUSD and are expected to close Nov 14. This tracker uses onchain data, updated hourly, to show how many freeze-snapshot holders have redeemed so far. <a href="https://thedefiant.io/news/defi/neutrl-opens-nusd-redemptions-at-51-cents-as-strata-junior-tranche-faces-wipeout" target="_blank" rel="noopener">What happened&nbsp;↗</a></p>
+<div class="kicker">NUSD / sNUSD · final report, archived Dec 19, 2026</div>
+<h1>Neutrl froze on Aug&nbsp;13.<br><em>Who redeemed before the end?</em></h1>
+<p class="lede"><a href="https://www.neutrl.finance/" target="_blank" rel="noopener">Neutrl</a> is a synthetic-dollar protocol (NUSD, staked as sNUSD). It <a href="https://x.com/Neutrl/status/2087863440136147224" target="_blank" rel="noopener">froze</a> NUSD and sNUSD on Aug 13, 2026 after a reserve shortfall. Redemptions reopened Sep 17 at a fixed 0.51 USDC per NUSD and were expected to close Nov 14. This page is the archived final report of the tracker. It uses onchain data through Dec 19, 2026 to show how many freeze-snapshot holders redeemed. <a href="https://thedefiant.io/news/defi/neutrl-opens-nusd-redemptions-at-51-cents-as-strata-junior-tranche-faces-wipeout" target="_blank" rel="noopener">What happened&nbsp;↗</a></p>
 <div class="win" id="win"></div>
 </div>
 <div class="ringbox">
 <div class="ringwrap"><svg id="ring" viewBox="0 0 440 440" role="img" aria-label="sNUSD snapshot wallets that have redeemed"></svg><div class="center" id="ringc"></div></div>
 <div class="rlegend" id="rlegend"></div>
 <div class="ringd" id="ringd"></div>
+</div>
+</section>
+<section class="wrap" id="final" aria-labelledby="final-h">
+<div class="final">
+<div class="fk">Final report · archived Dec 19, 2026 · redemption window closed Nov 14, 2026 · automated tracking paused</div>
+<h2 id="final-h">Where redemptions ended up</h2>
+<p class="fsub">Final figures from onchain data through block 26,665,244 (Dec 19, 2026, 10:15 AM ET). The redemption contract was never paused after the Nov 14 close, and small redemptions kept going through at the same 0.51 rate, the latest at 9:41 AM ET on Dec 19. Later redemptions are not reflected here.</p>
+<div class="fgrid">
+<div><div class="k">sNUSD snapshot holders redeemed</div><div class="v g">186<span style="color:var(--mut);font-size:.6em">/483</span></div><div class="n">38.5% of wallets · 33.3% of their snapshot capital</div></div>
+<div><div class="k">All snapshot holders redeemed</div><div class="v g">725<span style="color:var(--mut);font-size:.6em">/1,599</span></div><div class="n">45.3% of wallets · 42.0% of snapshot capital</div></div>
+<div><div class="k">USDC paid out</div><div class="v">$15.71M</div><div class="n">1,136 redemptions by 1,024 wallets, 30.81M NUSD burned</div></div>
+<div><div class="k">USDC reserve remaining</div><div class="v">$1.86M</div><div class="n">of $17.57M deposited · no top-up after Oct 21, nothing swept</div></div>
+</div>
+<ol class="ftl">
+<li><span class="d">Aug 13, 2026</span><span><b>Freeze.</b> Neutrl paused NUSD and sNUSD after a reserve shortfall. The snapshot is the state at the end of the block before the pause.</span></li>
+<li><span class="d">Sep 17, 2026</span><span><b>Redemptions reopen</b> at a fixed 0.51 USDC per NUSD. 237 redemptions paid $2.45M on the first day.</span></li>
+<li><span class="d">Oct 1, 2026</span><span><b>Tracker published</b> on GitHub Pages, with hourly refreshes from Oct 1.</span></li>
+<li><span class="d">Oct 21, 2026</span><span><b>Reserve top-up.</b> Neutrl added $4.56M USDC, bringing total funding to $17.57M. No funds were added after this.</span></li>
+<li><span class="d">Nov 6–13, 2026</span><span><b>Late whale rush.</b> $2.20M USDC paid in the eight days before the close. Five snapshot whales took $1.88M of it, led by 0x75d4…a209 with $678k.</span></li>
+<li><span class="d">Nov 14, 2026</span><span><b>Expected close.</b> $38k paid that day. The contract was not paused onchain, so redemptions stayed possible.</span></li>
+<li><span class="d">Nov 15 – Dec 19, 2026</span><span><b>After the close.</b> 105 more redemptions by 81 wallets paid $113.7k USDC. The largest were $30.9k on Nov 15, $26.8k on Dec 18 and $10.5k on Dec 17.</span></li>
+<li><span class="d">Dec 19, 2026</span><span><b>Archived.</b> Final data pulled and automated tracking switched off. The blacklisted 0xb0bf…9a9a wallet still holds about $13.21M and has never moved or redeemed. The rate is still 0.51.</span></li>
+</ol>
+<p class="fnote">Snapshot % counts only wallets that held at the freeze. USDC paid and the reserve include every redeemer, including wallets that got tokens after the snapshot.</p>
 </div>
 </section>
 <section class="wrap" id="reserve">
@@ -260,7 +301,7 @@ footer{margin:72px 0 0;padding:22px 0 34px;color:var(--mut);font-size:13px;borde
 <p>Neutrl froze after reporting that liquid reserves were far below book value of NUSD/sNUSD. Redemptions later reopened at 51¢ rather than par. This site tracks onchain redemption progress and reserve USDC left in the contract; it does not appraise off-chain assets or give recovery advice. See the hero <a href="#reserve">USDC reserve</a> figures.</p>
 </details>
 <details class="mdet faq-q" id="faq-source"><summary>Where does the data come from?</summary>
-<p>Public Ethereum mainnet event logs (NUSD/sNUSD transfers, Redeemed events, reserve USDC flows, Strata tranche state), pulled via keyless RPC and recomputed hourly. Expected close date (~end of Nov 14 / ~Nov 14–15, 2026) is Neutrl’s stated schedule, not an onchain deadline. Pipeline and definitions: <a href="https://github.com/TheYoungCrews/neutrl-redemption-tracker/blob/tracker/README.md" target="_blank" rel="noopener">GitHub README</a>.</p>
+<p>Public Ethereum mainnet event logs (NUSD/sNUSD transfers, Redeemed events, reserve USDC flows, Strata tranche state), pulled via keyless RPC. The tracker was archived on Dec 19, 2026 and is no longer refreshed. The close date (end of Nov 14, 2026) was Neutrl’s stated schedule, not an onchain deadline. Pipeline and definitions: <a href="https://github.com/TheYoungCrews/neutrl-redemption-tracker/blob/tracker/README.md" target="_blank" rel="noopener">GitHub README</a>.</p>
 </details>
 
 <h2 id="methodology"><span class="kick" aria-hidden="true">methodology</span>Methodology, sources and caveats</h2>
@@ -284,7 +325,7 @@ const T=D.times,B=D.blocks;
 const P=D.prev||null,SITE=D.site||{},CLOSE=SITE.close_date||"2026-11-14";
 const RATE_TXT=(D.rates&&D.rates.redemption_rate)||0.51;
 (()=>{const fresh=Date.now()/1000-B.as_of_ts<3*3600;
-document.getElementById("updated").innerHTML=`<span class="live${fresh?"":" stale"}">${fresh?"live":"delayed"}</span><span>Last updated <b>${T.as_of_short||T.as_of}</b></span><span class="hide-m">block <b>${blk(B.as_of)}</b></span><span class="hide-m">Updates hourly</span><span>rate <b>${RATE_TXT} USDC per NUSD</b></span><span class="hide-m">Snapshot (freeze) block <b>${blk(B.snapshot)}</b>, ${String(T.snapshot).replace(/, \d{1,2}:\d\d.*$/,"")}</span>`})();
+document.getElementById("updated").innerHTML=`<span class="arch">archived</span><span>Final data <b>${T.as_of_short||T.as_of}</b></span><span class="hide-m">block <b>${blk(B.as_of)}</b></span><span class="hide-m">Redemption window closed Nov 14, 2026</span><span class="hide-m">Automated tracking paused</span><span>rate <b>${RATE_TXT} USDC per NUSD</b></span><span class="hide-m">Snapshot (freeze) block <b>${blk(B.snapshot)}</b>, ${String(T.snapshot).replace(/, \d{1,2}:\d\d.*$/,"")}</span>`})();
 function daysLeft(){const today=new Date().toLocaleDateString("en-CA",{timeZone:"America/New_York"});return Math.max(0,Math.round((Date.parse(CLOSE)-Date.parse(today))/864e5)+1)} // counts to the END of the close day (ET), today included
 // 24h change chip (purple). Only rendered when build.py found a previous snapshot (P); never invented.
 function delta(cur,prv,kind){
@@ -301,11 +342,11 @@ function win(){
   const md=s=>new Date(s+"T12:00:00Z").toLocaleDateString("en-US",{month:"short",day:"numeric",timeZone:"UTC"});
   const cd=new Date(CLOSE+"T12:00:00Z").toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric",timeZone:"UTC"});
   const closeTxt=dl>1?`until the end of ${cd}, Neutrl's expected close date`:dl===1?`last day: expected to close at the end of ${cd}`:`redemption window expected to have closed (${cd})`;
-  let cells="";for(let i=0;i<total;i++)cells+=`<i class="${i<idx?"e":i===idx?"t":""}"></i>`;
-  const dayTxt=idx<0?"not open yet":idx>=total?"closed":`day ${idx+1} of ${total}`;
+  let cells="";for(let i=0;i<total;i++)cells+=`<i class="e"></i>`;
+  const dayTxt=idx<0?"not open yet":"closed";
   document.getElementById("win").innerHTML=`<div class="row"><span class="lbl">Redemption window<span class="hide-m"> · one block per day</span></span><b title="${closeTxt}">${dl>1?dl+" days left":dl===1?"last day":"closed"}</b></div>
-  <div class="days" role="img" aria-label="Redemption window ${md(open)} to ${cd}: ${dayTxt}; ${dl} day${dl===1?"":"s"} left, ${closeTxt}">${cells}</div>
-  <div class="row"><span class="lbl">${md(open)}<span class="hide-m"> · opened</span></span>${idx>=0&&idx<total?`<span class="lbl today"><span class="hide-m">today · </span>${dayTxt}</span>`:`<span class="lbl">${dayTxt}</span>`}<span class="lbl">${md(CLOSE)}<span class="hide-m"> · expected close</span></span></div>`;
+  <div class="days" role="img" aria-label="Redemption window ${md(open)} to ${cd}: closed">${cells}</div>
+  <div class="row"><span class="lbl">${md(open)}<span class="hide-m"> · opened</span></span>${idx>=0&&idx<total?`<span class="lbl today"><span class="hide-m">today · </span>${dayTxt}</span>`:`<span class="lbl">${dayTxt}</span>`}<span class="lbl">${md(CLOSE)}<span class="hide-m"> · closed</span></span></div>`;
 }
 // ring: one dot per sNUSD snapshot wallet; lit green = has redeemed; purple = first redemption in the 24h before the data's as-of block
 function ringDots(N,cx,cy,r0,r1){
@@ -496,7 +537,7 @@ function method(){
 <li>Verified contract source code on <a href="https://eth.blockscout.com/address/0xB3f07D3392102fC23264a78e2A1A8B6421123828?tab=contract" target="_blank" rel="noopener">Blockscout</a> / <a href="https://etherscan.io/address/0xB3f07D3392102fC23264a78e2A1A8B6421123828#code" target="_blank" rel="noopener">Etherscan</a>.</li>
 <li>Strata: <a href="https://docs.strata.markets/markets/neutrl-nusd" target="_blank" rel="noopener">Neutrl NUSD market docs</a>; <a href="https://docs.strata.markets/technical-documentation/contracts-details" target="_blank" rel="noopener">contract addresses</a>; <a href="https://docs.strata.markets/markets/neutrl-nusd/srnusd" target="_blank" rel="noopener">srNUSD</a>; <a href="https://docs.strata.markets/markets/neutrl-nusd/jrnusd" target="_blank" rel="noopener">jrNUSD</a>.</li></ul>
 </details>
-<p class="mut">Page generated ${T.generated||D.generated_at_utc+" (UTC)"}. Refreshed hourly by a <a href="https://github.com/TheYoungCrews/neutrl-redemption-tracker/actions/workflows/refresh.yml" target="_blank" rel="noopener">GitHub Actions workflow</a> (pull_logs.py → compute.py → build.py; code and data on the <a href="https://github.com/TheYoungCrews/neutrl-redemption-tracker/tree/tracker" target="_blank" rel="noopener">tracker branch</a>).</p>`;
+<p class="mut">Page generated ${T.generated||D.generated_at_utc+" (UTC)"}. Archived final report, Dec 19, 2026. Automated refreshes are paused; the data was previously refreshed hourly by a <a href="https://github.com/TheYoungCrews/neutrl-redemption-tracker/actions/workflows/refresh.yml" target="_blank" rel="noopener">GitHub Actions workflow</a> (pull_logs.py → compute.py → build.py; code and data on the <a href="https://github.com/TheYoungCrews/neutrl-redemption-tracker/tree/tracker" target="_blank" rel="noopener">tracker branch</a>).</p>`;
 }
 // ---- ENS (client-side, keyless): ensideas API -> ensdata API -> onchain ENS registry via public RPC (CORS-enabled)
 function keccak256(bytes){const RC=[1n,0x8082n,0x800000000000808an,0x8000000080008000n,0x808bn,0x80000001n,0x8000000080008081n,0x8000000000008009n,0x8an,0x88n,0x80008009n,0x8000000an,0x8000808bn,0x800000000000008bn,0x8000000000008089n,0x8000000000008003n,0x8000000000008002n,0x8000000000000080n,0x800an,0x800000008000000an,0x8000000080008081n,0x8000000000008080n,0x80000001n,0x8000000080008008n],

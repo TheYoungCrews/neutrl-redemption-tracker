@@ -84,18 +84,18 @@ payload.pop("snusd_wallet_first_redeem_ts", None)   # only the derived counts ar
 def usdc_short(v):
     return f"${v/1e6:.2f}M" if v >= 1e6 else f"${v/1e3:.1f}k" if v >= 1e3 else f"${v:.0f}"
 SA, SS, T = d["summary_all"], d["summary_snusd"], d["totals"]
-meta_desc = (f"Neutrl Redemption Tracker: freeze Aug 13, 2026; redemptions at 51¢ (0.51 USDC per NUSD); expected close ~Nov 14/15, 2026. "
+meta_desc = (f"Neutrl Redemption Tracker, archived final report (Dec 19, 2026). Freeze Aug 13, 2026; redemptions at 51¢ (0.51 USDC per NUSD); window closed Nov 14, 2026. "
              f"{SA['pct_capital']:.1f}% of snapshot NUSD/sNUSD capital redeemed (sNUSD holders {SS['pct_capital']:.1f}%). "
-             f"{usdc_short(T['usdc_paid'])} USDC paid out, {usdc_short(T['usdc_reserve_now'])} left in reserve, "
-             f"{days_left} days left. Onchain data as of {as_of_date.strftime('%b %-d, %Y')}, updated hourly.")
+             f"{usdc_short(T['usdc_paid'])} USDC paid out, {usdc_short(T['usdc_reserve_now'])} left in reserve. "
+             f"Final onchain data as of {as_of_date.strftime('%b %-d, %Y')}; automated tracking paused.")
 og_desc = ("Neutrl froze NUSD and sNUSD on Aug 13, 2026 after a reserve shortfall. Redemptions reopened Sep 17 at 51¢ "
-           "(0.51 USDC per NUSD) and are expected to close ~Nov 14/15, 2026. Independent onchain tracker, updated hourly.")
+           "(0.51 USDC per NUSD) and the window closed Nov 14, 2026. Archived final report of the independent onchain tracker.")
 tokens = {"__SITE_URL__": SITE_URL, "__META_DESC__": meta_desc, "__OG_DESC__": og_desc,
           "__OG_IMAGE__": f"{SITE_URL}og.png?v=__OG_HASH__",   # filled in after og.png is rendered
           "__OG_ALT__": (f"Neutrl Redemption Tracker share card: dot ring of {SS['redeemed_wallets']:,} of {SS['wallets']:,} sNUSD snapshot wallets redeemed; "
                          f"{SA['pct_capital']:.1f}% of snapshot capital redeemed (all holders), "
                          f"{SS['pct_capital']:.1f}% (sNUSD holders); {usdc_short(T['usdc_paid'])} USDC paid out; {usdc_short(T['usdc_reserve_now'])} USDC left in reserve; "
-                         f"{days_left} days left until the expected ~Nov 14/15, 2026 close; onchain data as of {as_of_date.strftime('%b %-d, %Y')}, updated hourly")}
+                         f"redemption window closed Nov 14, 2026; final onchain data as of {as_of_date.strftime('%b %-d, %Y')}; archived final report")}
 tpl = open("template.html").read()
 for k, v in tokens.items():
     tpl = tpl.replace(k, html.escape(v, quote=True))
@@ -135,7 +135,7 @@ _llms = f"""# Neutrl Redemption Tracker
 Site: {SITE_URL}
 Source: https://github.com/TheYoungCrews/neutrl-redemption-tracker
 README: https://github.com/TheYoungCrews/neutrl-redemption-tracker/blob/tracker/README.md
-Updates: hourly (GitHub Actions on the tracker branch → GitHub Pages)
+Status: archived final report (Dec 19, 2026); automated refreshes paused
 
 ## What it is
 A static dashboard that rebuilds freeze-snapshot holder positions and Neutrl portal redemptions from Ethereum mainnet event logs. Not affiliated with Neutrl or Strata. Not financial advice.
@@ -143,7 +143,7 @@ A static dashboard that rebuilds freeze-snapshot holder positions and Neutrl por
 ## Key facts
 - Freeze: Aug 13, 2026 (sNUSD pause); snapshot = end of prior block
 - Redemption rate: 0.51 USDC per NUSD (51¢), fixed onchain since reopen (Sep 17, 2026)
-- Expected close: ~end of Nov 14 / ~Nov 14–15, 2026 (Neutrl schedule; not an onchain deadline)
+- Close: end of Nov 14, 2026 (Neutrl schedule; not an onchain deadline). The contract was not paused, and small redemptions continued afterwards
 - Data as of: {as_of_date.isoformat()} (block {b['as_of']}); page dateModified {_date_mod}
 
 ## Key definitions
@@ -236,12 +236,12 @@ h1{{font:400 64px/1 "Instrument Serif",Georgia,serif;letter-spacing:-.02em;margi
 .f{{grid-column:1/-1;display:flex;justify-content:space-between;font:400 16px "Geist Mono",monospace;color:#8F899B;border-top:1px solid #1C1924;padding-top:16px}}.f b{{color:#F2EEE6;font-weight:400}}
 </style></head><body>
 <div class="brand">{_mark_svg(40, 10)}<b>Neutrl Redemption Tracker</b><span>independent, onchain</span></div>
-<div class="l"><div class="kick">NUSD / sNUSD &middot; redemptions since the freeze</div>
-<h1>Neutrl froze on Aug&nbsp;13.<br><em>Who has redeemed since?</em></h1>
+<div class="l"><div class="kick">NUSD / sNUSD &middot; final report, archived Dec 19, 2026</div>
+<h1>Neutrl froze on Aug&nbsp;13.<br><em>Who redeemed before the end?</em></h1>
 <div class="k"><div class="v">{pa:.1f}%</div><div class="t">of snapshot capital redeemed<br>sNUSD holders <b>{ps:.1f}%</b></div></div>
-<div class="row"><div><b>{big(usdc_short(T["usdc_paid"]))}</b>USDC paid out</div><div><b>{big(usdc_short(T["usdc_reserve_now"]))}</b>left in reserve</div><div><b>{days_txt}</b>days left (Nov 14)</div></div></div>
+<div class="row"><div><b>{big(usdc_short(T["usdc_paid"]))}</b>USDC paid out</div><div><b>{big(usdc_short(T["usdc_reserve_now"]))}</b>left in reserve</div><div><b>Nov 14</b>window closed</div></div></div>
 <div class="r">{ring_svg(ring["wallets"], ring["redeemed"], ring["latest"])}<div class="c"><div class="n">{ring["redeemed"]:,}<span>/{ring["wallets"]:,}</span></div><div class="s">sNUSD wallets<br>redeemed</div><div class="p">{SS["pct_wallets"]:.1f}%</div></div></div>
-<div class="f"><span>Onchain data as of <b>{as_of_date.strftime("%b %-d, %Y")}</b> &middot; updated hourly</span><b>{html.escape(host)}</b></div>
+<div class="f"><span>Onchain data as of <b>{as_of_date.strftime("%b %-d, %Y")}</b> &middot; archived final report</span><b>{html.escape(host)}</b></div>
 </body></html>"""
 if chrome:
     sz = shoot(og_html(), "site/og.png", 1200, 630)
